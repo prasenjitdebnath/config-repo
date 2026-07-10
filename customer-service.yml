@@ -1,0 +1,5 @@
+retry:
+  max-attempts: 3
+
+customer:
+  greeting: "Welcome to Customer Service v1"
