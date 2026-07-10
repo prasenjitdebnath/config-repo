@@ -2,4 +2,4 @@ retry:
   max-attempts: 5
 
 order:
-  greeting: "Welcome to Order Service v2"
+  greeting: "Welcome to Order Service v1"
